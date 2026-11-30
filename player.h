@@ -57,6 +57,8 @@ struct player_info {
 	/* status */
 	enum player_status status;
 	int pos;
+	/* exact seek position, valid if position_seeked is set */
+	double seek_pos;
 	int current_bitrate;
 
 	int buffer_fill;
